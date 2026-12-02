@@ -15,6 +15,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   commit carries only what the task changed and says in one line what is in
   and what was left out. `docs/guide/tensei.md` describes both.
 
+### Changed
+
+- **`meeting-review` now starts only when you type `/daikenja:meeting-review`.**
+  It ran once across two machines, and being startable by plain words kept its
+  description in every session's skill listing, about 70 tokens a turn. Tensei
+  no longer routes a pasted meeting transcript to it: Claude offers the
+  command once, in one line. Its behaviour and its hand-off to `project-log`
+  are unchanged, and `project-log` stays startable by plain words. The
+  Commands, Reviewing, Install, FAQ and Tensei guide pages now say six skills
+  start from plain words, not seven. Update your installed Tensei with
+  `/daikenja:tensei`; see `docs/upgrading.md`.
+
 ## [0.14.0] - 2026-11-13
 
 ### Changed

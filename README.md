@@ -53,7 +53,7 @@ pushed. Coming from an earlier version? See
 | Check a message you cannot afford to get wrong | `preflight` | [Writing](docs/guide/writing.md) |
 | Keep a record of what a project decided | `project-log` | [Ledger](docs/guide/ledger.md) |
 | Catch up on a project after time away | `project-catchup` | [Ledger](docs/guide/ledger.md) |
-| Turn a meeting transcript into decisions and action items | `meeting-review` | [Reviewing](docs/guide/reviewing.md) |
+| Turn a meeting transcript into decisions and action items | `meeting-review` (typed only) | [Reviewing](docs/guide/reviewing.md) |
 | Check a document or thread against what was already decided | `judgement` | [Reviewing](docs/guide/reviewing.md) |
 | Get straighter answers from Claude in every session -- the finding first, how sure it is, risks up front, options ranked | `tensei` (optional) | [Tensei](docs/guide/tensei.md) -- see the side-by-side |
 | Get a thread summarised or checked without leaving Slack | the optional Slack bot | [Slack bot](docs/guide/slack-bot.md) |

@@ -41,6 +41,37 @@ Everything here is written to be done by hand if you would rather.
   promoted by the same release step and checked against each other. They are not
   links.
 
+## [Unreleased]
+
+### `meeting-review` runs only when typed, and Tensei offers it
+
+Affects you if you used "what came out of this call?" to start `meeting-review`,
+or have Tensei installed.
+
+- **What changed on disk:** nothing yet. `meeting-review` is no longer startable
+  by plain words, and the shipped Tensei no longer routes a pasted meeting
+  transcript to it: it offers `/daikenja:meeting-review` once instead. Your
+  installed `~/.claude/daikenja/tensei.md` is a copy and does not change by
+  itself.
+- **If you do nothing:** pasting a transcript no longer starts the skill, and
+  your installed Tensei keeps telling Claude to route a transcript to a skill
+  it can no longer start, so Claude may try and fail or improvise the review.
+  Nothing breaks.
+- **The edit:**
+
+  ```
+  before:  a pasted meeting transcript is routed to meeting-review
+  after:   a pasted meeting transcript gets one line offering /daikenja:meeting-review
+  ```
+
+  Type `/daikenja:meeting-review` to run it. For Tensei, run
+  `/daikenja:tensei`, which shows the change and asks once before updating.
+- **Can `setup-user` make it for you?** No. Tensei is updated by
+  `/daikenja:tensei`; a copy you edited by hand is never overwritten without
+  asking.
+- **Reversible?** Yes. The previous Tensei copy is backed up under
+  `~/.claude/backups/tensei-<UTC timestamp>/` before it is replaced.
+
 ## [0.14.0] - 2026-11-13
 
 ### `personas.md` and persona-derived output carry a private marker
