@@ -17,8 +17,10 @@
 
 ## Meeting transcripts: `meeting-review`
 
-Paste a transcript, or ask what came out of a call. `meeting-review` sorts what
-was said into decisions, action items with owners and dates, and questions left
+Type `/daikenja:meeting-review`, then paste a transcript or give a file path.
+It starts only when you type the command: pasting a transcript on its own
+does not start it, and with Tensei installed Claude offers the command in one
+line. `meeting-review` sorts what was said into decisions, action items with owners and dates, and questions left
 open. Decisions become `DECISIONS.md` entries -- the rule and why, while who
 closed it stays in the report; action items and open questions both become
 open items in `open.md`, with their owner. It then asks whether to log them,

@@ -5,6 +5,7 @@ metadata:
   owner: Carlos
   version: 1
   writes-through: project-log
+disable-model-invocation: true
 ---
 
 # Meeting review

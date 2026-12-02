@@ -103,7 +103,7 @@ Paths: `templates/personas.md`, `skills/remember-persona/`, `docs/reviewer-perso
 
 ## Skill invocation
 
-Paths: `skills/compose/`, `docs/guide/commands.md`
+Paths: `skills/compose/`, `skills/meeting-review/`, `templates/tensei.md`, `docs/guide/commands.md`
 
 - **`compose` is model-invocable on a narrow trigger: the words "compose",
   "run compose on" or "polish this message", or a message Claude will post or
@@ -114,6 +114,14 @@ Paths: `skills/compose/`, `docs/guide/commands.md`
 - **`compose` never posts or sends; posting stays with the caller, after the
   user's explicit yes to the final text.** — a model-invoked draft must not
   become a send path. Revisit: never. Source: #337
+- **`meeting-review` is typed-only (`disable-model-invocation: true`), and
+  Tensei offers `/daikenja:meeting-review` once, in one line, when a meeting
+  transcript is pasted instead of routing to it.** — it ran once across the
+  maintainer's two machines, while being listed every session costs about 70
+  tokens a turn; `project-log` stays model-invocable because it is used often
+  and Tensei's logging offer starts it, and the hand-off from `meeting-review`
+  to `project-log` is unchanged. Revisit: if having to type the command turns
+  out to block real use. Source: #344
 
 ## Slack bot
 

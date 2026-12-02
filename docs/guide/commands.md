@@ -6,7 +6,7 @@
 > ask for it in plain words. Typing the command always works: type `/` in the
 > message box and pick from the list.
 
-Seven skills also start when you describe what you want; the rest run only when
+Six skills also start when you describe what you want; the rest run only when
 you type them. "Plain words" below shows a phrase that works; a dash means
 type the command. When plain words stop working, see
 [Install § When plain words do not start a skill](install.md#when-plain-words-do-not-start-a-skill).
@@ -41,7 +41,7 @@ More: [The project ledger](ledger.md).
 
 | To... | Command | Plain words |
 |---|---|---|
-| Turn a transcript into ledger entries | `/daikenja:meeting-review` | "what came out of this call?" |
+| Turn a transcript into ledger entries | `/daikenja:meeting-review` | -- |
 | Review a document before sharing | `/daikenja:doc-review` | "review this doc" |
 | Check claims against the ledger | `/daikenja:judgement` | "is this right?" |
 | Get coaching on how you handled a thread | `/daikenja:self-review` | -- |
