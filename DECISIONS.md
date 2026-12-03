@@ -88,7 +88,7 @@ Paths: `skills/compose/`, `skills/preflight/`, `docs/stance-check.md`, `docs/rew
 
 ## Persona notes and what is derived from them
 
-Paths: `templates/personas.md`, `skills/remember-persona/`, `docs/reviewer-personas.md`, `skills/preflight/`, `templates/tensei.md`
+Paths: `templates/personas.md`, `skills/remember-persona/`, `docs/reviewer-personas.md`, `skills/preflight/`
 
 - **Anything derived from `personas.md` is written only to the session's
   scratch folder, and its first line is `<!-- daikenja:private -->`; that
@@ -103,7 +103,7 @@ Paths: `templates/personas.md`, `skills/remember-persona/`, `docs/reviewer-perso
 
 ## Skill invocation
 
-Paths: `skills/compose/`, `skills/meeting-review/`, `templates/tensei.md`, `docs/guide/commands.md`
+Paths: `skills/compose/`, `skills/meeting-review/`, `docs/guide/commands.md`
 
 - **`compose` is model-invocable on a narrow trigger: the words "compose",
   "run compose on" or "polish this message", or a message Claude will post or
@@ -114,14 +114,23 @@ Paths: `skills/compose/`, `skills/meeting-review/`, `templates/tensei.md`, `docs
 - **`compose` never posts or sends; posting stays with the caller, after the
   user's explicit yes to the final text.** — a model-invoked draft must not
   become a send path. Revisit: never. Source: #337
-- **`meeting-review` is typed-only (`disable-model-invocation: true`), and
-  Tensei offers `/daikenja:meeting-review` once, in one line, when a meeting
-  transcript is pasted instead of routing to it.** — it ran once across the
+- **`meeting-review` is typed-only (`disable-model-invocation: true`); a pasted
+  meeting transcript gets a one-line offer of `/daikenja:meeting-review`, made
+  by the Tensei plugin, instead of a route to it.** — it ran once across the
   maintainer's two machines, while being listed every session costs about 70
   tokens a turn; `project-log` stays model-invocable because it is used often
-  and Tensei's logging offer starts it, and the hand-off from `meeting-review`
-  to `project-log` is unchanged. Revisit: if having to type the command turns
+  and the Tensei plugin's logging offer starts it, and the hand-off from
+  `meeting-review` to `project-log` is unchanged. Revisit: if having to type the command turns
   out to block real use. Source: #344
+
+## Tensei
+
+Paths: `README.md`, `docs/upgrading.md`
+
+- **Tensei lives in [by-carlos/tensei](https://github.com/by-carlos/tensei),
+  delivered as its own plugin; this plugin ships no copy of it, no installer
+  and no vendored file for it.** — a second copy would load the rules twice
+  and leave a stale one to maintain. Revisit: never. Source: #343
 
 ## Slack bot
 

@@ -176,8 +176,8 @@ install it, how to try it, and where to read next. Depth lives in
   an **In short:** box. A new page is added to the nav line of every page and
   to the README's Documentation table.
 - **One name per concept, one canonical place per fact.** Other pages link to
-  it rather than restating it. "Persona" (notes on a real person), "reviewer"
-  (`preflight`'s built-in readers) and "Tensei" are kept apart.
+  it rather than restating it. "Persona" (notes on a real person) and "reviewer"
+  (`preflight`'s built-in readers) are kept apart.
 - **Diagrams.** The SVGs in `docs/diagrams/` are hand-written source with a
   `<title>`, `<desc>` and `aria-label`; a change that alters what one shows
   updates it in the same pull request. Mermaid blocks inside guide pages

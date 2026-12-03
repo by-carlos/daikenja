@@ -1,6 +1,6 @@
 # Reviewing things
 
-[Home](../../README.md) · [Install](install.md) · [Commands](commands.md) · [Writing](writing.md) · [Ledger](ledger.md) · **Reviewing** · [Tensei](tensei.md) · [Your data](your-data.md) · [Slack bot](slack-bot.md) · [FAQ](faq.md) · [Why](why.md)
+[Home](../../README.md) · [Install](install.md) · [Commands](commands.md) · [Writing](writing.md) · [Ledger](ledger.md) · **Reviewing** · [Your data](your-data.md) · [Slack bot](slack-bot.md) · [FAQ](faq.md) · [Why](why.md)
 
 > **In short:** four skills that read something and report on it, without
 > rewriting it. A meeting transcript becomes proposed ledger entries; a
@@ -19,8 +19,8 @@
 
 Type `/daikenja:meeting-review`, then paste a transcript or give a file path.
 It starts only when you type the command: pasting a transcript on its own
-does not start it, and with Tensei installed Claude offers the command in one
-line. `meeting-review` sorts what was said into decisions, action items with owners and dates, and questions left
+does not start it, and with the [Tensei plugin](https://github.com/by-carlos/tensei) installed
+Claude offers the command in one line. `meeting-review` sorts what was said into decisions, action items with owners and dates, and questions left
 open. Decisions become `DECISIONS.md` entries -- the rule and why, while who
 closed it stays in the report; action items and open questions both become
 open items in `open.md`, with their owner. It then asks whether to log them,

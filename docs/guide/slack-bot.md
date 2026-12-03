@@ -1,6 +1,6 @@
 # The Slack bot (optional)
 
-[Home](../../README.md) · [Install](install.md) · [Commands](commands.md) · [Writing](writing.md) · [Ledger](ledger.md) · [Reviewing](reviewing.md) · [Tensei](tensei.md) · [Your data](your-data.md) · **Slack bot** · [FAQ](faq.md) · [Why](why.md)
+[Home](../../README.md) · [Install](install.md) · [Commands](commands.md) · [Writing](writing.md) · [Ledger](ledger.md) · [Reviewing](reviewing.md) · [Your data](your-data.md) · **Slack bot** · [FAQ](faq.md) · [Why](why.md)
 
 > **In short:** a small program you run yourself, so you can get a thread
 > summarised or checked against your ledgers without leaving Slack. One

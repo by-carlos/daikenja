@@ -43,50 +43,63 @@ Everything here is written to be done by hand if you would rather.
 
 ## [Unreleased]
 
-### `meeting-review` runs only when typed, and Tensei offers it
+### Tensei moved to its own plugin
 
-Affects you if you used "what came out of this call?" to start `meeting-review`,
-or have Tensei installed.
+Only affects you if you installed Tensei with `/daikenja:tensei`.
 
-- **What changed on disk:** nothing yet. `meeting-review` is no longer startable
-  by plain words, and the shipped Tensei no longer routes a pasted meeting
-  transcript to it: it offers `/daikenja:meeting-review` once instead. Your
-  installed `~/.claude/daikenja/tensei.md` is a copy and does not change by
-  itself.
-- **If you do nothing:** pasting a transcript no longer starts the skill, and
-  your installed Tensei keeps telling Claude to route a transcript to a skill
-  it can no longer start, so Claude may try and fail or improvise the review.
+- **What changed on disk:** nothing yet. The `tensei` skill, its template and
+  the user guide page are gone from this plugin. Tensei now ships as a
+  separate plugin, [by-carlos/tensei](https://github.com/by-carlos/tensei),
+  that switches its rules on by itself. The copy `/daikenja:tensei` wrote to
+  your machine stays where it is and keeps loading.
+- **If you do nothing:** your installed copy keeps working, but it never
+  updates again. Once you install the new plugin, the rules load twice.
+- **The edit:** install the `tensei` plugin, then run its uninstaller, which
+  removes the old copy after backing it up:
+
+  ```
+  /tensei:uninstall-legacy
+  ```
+
+  Or do it by hand:
+
+  ```
+  remove from ~/.claude/CLAUDE.md:  @~/.claude/daikenja/tensei.md
+  delete:  ~/.claude/daikenja/tensei.md
+  delete:  ~/.claude/daikenja/plan-review-lenses.md
+  delete:  ~/.claude/daikenja/.tensei-manifest.json
+  ```
+
+- **Can `setup-user` make it for you?** No. `setup-user` never touches your
+  `~/.claude/CLAUDE.md`. The new plugin's uninstaller does the removal.
+- **Reversible?** Yes. The uninstaller backs the files up under
+  `~/.claude/backups/tensei-<UTC timestamp>/` first; by hand, keep a copy
+  before deleting.
+
+### `meeting-review` runs only when typed
+
+Affects you if you used "what came out of this call?" to start `meeting-review`.
+
+- **What changed on disk:** nothing. `meeting-review` is no longer startable by
+  plain words.
+- **If you do nothing:** pasting a transcript no longer starts the skill.
   Nothing breaks.
-- **The edit:**
-
-  ```
-  before:  a pasted meeting transcript is routed to meeting-review
-  after:   a pasted meeting transcript gets one line offering /daikenja:meeting-review
-  ```
-
-  Type `/daikenja:meeting-review` to run it. For Tensei, run
-  `/daikenja:tensei`, which shows the change and asks once before updating.
-- **Can `setup-user` make it for you?** No. Tensei is updated by
-  `/daikenja:tensei`; a copy you edited by hand is never overwritten without
-  asking.
-- **Reversible?** Yes. The previous Tensei copy is backed up under
-  `~/.claude/backups/tensei-<UTC timestamp>/` before it is replaced.
+- **The edit:** none. Type `/daikenja:meeting-review` to run it.
+- **Can `setup-user` make it for you?** Nothing needs making.
+- **Reversible?** Nothing on your disk changed, so there is nothing to undo.
 
 ## [0.14.0] - 2026-11-13
 
 ### `personas.md` and persona-derived output carry a private marker
 
-Affects you if you keep a `personas.md` file or have Tensei installed.
+Affects you if you keep a `personas.md` file.
 
 - **What changed on disk:** nothing yet. The shipped `personas.md` template now
-  starts with the line `<!-- daikenja:private -->`, and the shipped Tensei
-  keeps anything derived from persona notes in the session's scratch folder,
-  with the same first line.
+  starts with the line `<!-- daikenja:private -->`.
 - **If you do nothing:** the next time `remember-persona` writes to your
   `personas.md`, it adds the marker as line 1 in the same write and tells you.
   Until then the file has no marker, so a git hook that looks for the line
-  cannot recognise it. Your installed Tensei keeps its old wording until you
-  update it.
+  cannot recognise it.
 - **The edit:**
 
   ```
@@ -95,11 +108,9 @@ Affects you if you keep a `personas.md` file or have Tensei installed.
            # Personas
   ```
 
-  For Tensei, run `/daikenja:tensei`, which shows the change and asks once
-  before updating.
 - **Can `setup-user` make it for you?** No. `setup-user` never edits an
   existing `personas.md`. Add the line by hand, or let `remember-persona` add it
-  on its next write. Tensei is updated by `/daikenja:tensei`.
+  on its next write.
 - **Reversible?** Yes. Delete the line; `remember-persona` adds it back on its
   next write.
 
@@ -238,82 +249,17 @@ it does not know:
 5. Run `python -m daikenja_bot --check` from `bot/`; it names any project still
    unreadable.
 
-### Tensei gained a design review and a second installed file
+### Tensei updates now come from its own plugin
 
 Only affects you if you installed Tensei with `/daikenja:tensei`.
 
-- **What changed on disk:** nothing yet. The shipped `templates/tensei.md`
-  gained a rule in *Recommending a design* that reads
-  `~/.claude/daikenja/plan-review-lenses.md`, and the plugin now ships that
-  file as `templates/plan-review-lenses.md`. Neither reaches your machine by
-  itself.
-- **If you do nothing:** your sessions keep the older text and run no design
-  review. If you update `tensei.md` by hand without the lens file, a durable
-  design recommendation says the lens file is missing and goes out
-  unreviewed. Nothing breaks.
-- **The edit:**
-
-  ```
-  before:  ~/.claude/daikenja/tensei.md            (no lens review)
-  after:   ~/.claude/daikenja/tensei.md            matching the shipped template
-           ~/.claude/daikenja/plan-review-lenses.md  matching the shipped template
-  ```
-
-- **Can `setup-user` make it for you?** No. Run `/daikenja:tensei`: it shows
-  what changed, asks once, and writes both files. A `tensei.md` you edited by
-  hand is never overwritten without asking; the lens file is still added,
-  but it does nothing until your copy has the new paragraph in *Recommending
-  a design*: copy it in from the shipped template, or take the overwrite
-  option.
-- **Reversible?** Yes. Replaced copies are backed up under
-  `~/.claude/backups/tensei-<UTC timestamp>/`, and uninstalling removes both
-  files.
-
-### Tensei names a recorded decision in words, not by ID
-
-Only affects you if you installed Tensei with `/daikenja:tensei`.
-
-- **What changed on disk:** nothing yet. The shipped `templates/tensei.md`
-  no longer gives "D-003 chose the other path" as its example of naming a
-  recorded decision, because decisions in `DECISIONS.md` have no IDs. Your
-  installed `~/.claude/daikenja/tensei.md` is a copy and does not change by
-  itself.
-- **If you do nothing:** your sessions keep the older example. Nothing
-  breaks; Claude may cite a decision by an ID your ledger does not have.
-- **The edit:**
-
-  ```
-  before:  ("D-003 chose the other path")
-  after:   ("the ledger says schema changes are frozen until the rollout completes")
-  ```
-
-- **Can `setup-user` make it for you?** No. Run `/daikenja:tensei`: it shows
-  what changed and asks once whether to adopt it. A copy you edited by hand
-  is never overwritten without asking.
-- **Reversible?** Yes. The previous copy is backed up under
-  `~/.claude/backups/tensei-<UTC timestamp>/` before it is replaced.
-
-### Tensei gained a way-of-working section
-
-Only affects you if you installed Tensei with `/daikenja:tensei`.
-
-- **What changed on disk:** nothing yet. The shipped `templates/tensei.md`
-  gained two sections -- *Recommending a design* and *Working practice* --
-  and three rules in *The discipline*. Your installed
-  `~/.claude/daikenja/tensei.md` is a copy and does not change by itself.
-- **If you do nothing:** your sessions keep the older text. Nothing breaks.
-- **The edit:**
-
-  ```
-  before:  ~/.claude/daikenja/tensei.md without "## Recommending a design"
-  after:   ~/.claude/daikenja/tensei.md matching the shipped template
-  ```
-
-- **Can `setup-user` make it for you?** No. Run `/daikenja:tensei`: it shows
-  what changed and asks once whether to adopt it. A copy you edited by hand
-  is never overwritten without asking.
-- **Reversible?** Yes. The previous copy is backed up under
-  `~/.claude/backups/tensei-<UTC timestamp>/` before it is replaced.
+- **What changed on disk:** nothing. Later changes to Tensei's rules ship in
+  [by-carlos/tensei](https://github.com/by-carlos/tensei), not in this plugin.
+  See the `[Unreleased]` section above for how to switch.
+- **If you do nothing:** your installed copy keeps its current text.
+- **The edit:** none here.
+- **Can `setup-user` make it for you?** No.
+- **Reversible?** Not applicable.
 
 ## [0.11.2] - 2026-09-25
 
