@@ -1,6 +1,6 @@
 # The project ledger
 
-[Home](../../README.md) · [Install](install.md) · [Commands](commands.md) · [Writing](writing.md) · **Ledger** · [Reviewing](reviewing.md) · [Tensei](tensei.md) · [Your data](your-data.md) · [Slack bot](slack-bot.md) · [FAQ](faq.md) · [Why](why.md)
+[Home](../../README.md) · [Install](install.md) · [Commands](commands.md) · [Writing](writing.md) · **Ledger** · [Reviewing](reviewing.md) · [Your data](your-data.md) · [Slack bot](slack-bot.md) · [FAQ](faq.md) · [Why](why.md)
 
 > **In short:** a project's ledger is two plain text files in its git
 > repository: `DECISIONS.md`, the decisions still in force, and

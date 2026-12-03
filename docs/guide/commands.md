@@ -1,6 +1,6 @@
 # Commands
 
-[Home](../../README.md) · [Install](install.md) · **Commands** · [Writing](writing.md) · [Ledger](ledger.md) · [Reviewing](reviewing.md) · [Tensei](tensei.md) · [Your data](your-data.md) · [Slack bot](slack-bot.md) · [FAQ](faq.md) · [Why](why.md)
+[Home](../../README.md) · [Install](install.md) · **Commands** · [Writing](writing.md) · [Ledger](ledger.md) · [Reviewing](reviewing.md) · [Your data](your-data.md) · [Slack bot](slack-bot.md) · [FAQ](faq.md) · [Why](why.md)
 
 > **In short:** every Daikenja skill, what it is for, and whether you can just
 > ask for it in plain words. Typing the command always works: type `/` in the
@@ -54,9 +54,8 @@ More: [Reviewing things](reviewing.md).
 |---|---|---|
 | Set yourself up, once | `/daikenja:setup-user` | -- |
 | Register a project, once per project | `/daikenja:setup-project` | -- |
-| Adopt, update or remove Tensei, the Daikenja way of working | `/daikenja:tensei` | -- |
 
-More: [Install and update](install.md#after-installing), [Tensei](tensei.md).
+More: [Install and update](install.md#after-installing). Tensei, the way of working, is now [its own plugin](https://github.com/by-carlos/tensei).
 
 ## Typing a word after the command
 

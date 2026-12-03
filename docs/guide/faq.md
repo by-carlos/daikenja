@@ -1,6 +1,6 @@
 # FAQ
 
-[Home](../../README.md) · [Install](install.md) · [Commands](commands.md) · [Writing](writing.md) · [Ledger](ledger.md) · [Reviewing](reviewing.md) · [Tensei](tensei.md) · [Your data](your-data.md) · [Slack bot](slack-bot.md) · **FAQ** · [Why](why.md)
+[Home](../../README.md) · [Install](install.md) · [Commands](commands.md) · [Writing](writing.md) · [Ledger](ledger.md) · [Reviewing](reviewing.md) · [Your data](your-data.md) · [Slack bot](slack-bot.md) · **FAQ** · [Why](why.md)
 
 > **In short:** most surprises come from three things -- being outside Claude
 > Code, expecting plain words to start a command that has to be typed, or a
@@ -99,6 +99,6 @@ committed yet". [Writing to it](ledger.md#writing-to-it-project-log)
   `remember-persona`. [Writing](writing.md#remember-how-someone-reads-remember-persona)
 - **Reviewers** are the built-in readers `preflight` checks a draft against.
   [Writing](writing.md#challenge-a-draft-before-it-goes-out-preflight)
-- **Tensei** is not a persona at all: it is the optional Daikenja way of
-  working, for how Claude answers and works with *you*.
-  [Tensei](tensei.md)
+- **Tensei** is not a persona at all: it is the way of working for how Claude
+  answers and works with *you*, and it now ships as
+  [its own plugin](https://github.com/by-carlos/tensei).

@@ -7,26 +7,29 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-### Added
+### Removed
 
-- **Two working-practice rules in Tensei.** Finished work now says what was
-  not exercised -- not run, not deployed or not verified -- and reads "Nothing
-  left unverified" when nothing was left out; the line is never omitted. A
-  commit carries only what the task changed and says in one line what is in
-  and what was left out. `docs/guide/tensei.md` describes both.
+- **Tensei, the way of working, has moved to its own plugin.** The `tensei`
+  skill, its installed template and review-lens file, the Tensei guide page and
+  the check that kept the lens file in sync with plan-staged-rollout are gone
+  from Daikenja, and `/daikenja:setup-user` no longer offers it. Tensei now
+  ships as the `tensei` plugin in
+  [by-carlos/tensei](https://github.com/by-carlos/tensei), which switches its
+  rules on by itself. A copy installed with `/daikenja:tensei` keeps loading
+  and never updates, so install the new plugin and remove the old copy; the
+  steps are in `docs/upgrading.md`.
 
 ### Changed
 
 - **`meeting-review` now starts only when you type `/daikenja:meeting-review`.**
   It ran once across two machines, and being startable by plain words kept its
-  description in every session's skill listing, about 70 tokens a turn. Tensei
-  no longer routes a pasted meeting transcript to it: Claude offers the
-  command once, in one line. Its behaviour and its hand-off to `project-log`
+  description in every session's skill listing, about 70 tokens a turn. A
+  pasted meeting transcript is no longer routed to it: the Tensei plugin offers
+  the command once, in one line. Its behaviour and its hand-off to `project-log`
   are unchanged, its description now says it runs only when typed, and
   `project-log` stays startable by plain words. The
-  Commands, Reviewing, Install, FAQ and Tensei guide pages now say six skills
-  start from plain words, not seven. Update your installed Tensei with
-  `/daikenja:tensei`; see `docs/upgrading.md`.
+  Commands, Reviewing, Install and FAQ guide pages now say six skills start
+  from plain words, not seven.
 
 ## [0.14.0] - 2026-11-13
 

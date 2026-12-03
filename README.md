@@ -55,7 +55,7 @@ pushed. Coming from an earlier version? See
 | Catch up on a project after time away | `project-catchup` | [Ledger](docs/guide/ledger.md) |
 | Turn a meeting transcript into decisions and action items | `meeting-review` (typed only) | [Reviewing](docs/guide/reviewing.md) |
 | Check a document or thread against what was already decided | `judgement` | [Reviewing](docs/guide/reviewing.md) |
-| Get straighter answers from Claude in every session -- the finding first, how sure it is, risks up front, options ranked | `tensei` (optional) | [Tensei](docs/guide/tensei.md) -- see the side-by-side |
+| Get straighter answers from Claude in every session -- the finding first, how sure it is, risks up front, options ranked | the separate Tensei plugin | [by-carlos/tensei](https://github.com/by-carlos/tensei) |
 | Get a thread summarised or checked without leaving Slack | the optional Slack bot | [Slack bot](docs/guide/slack-bot.md) |
 | Have something send, post or schedule on your behalf | **Not this.** It drafts and records; you send. | [Why](docs/guide/why.md) |
 
@@ -85,9 +85,9 @@ Screenshots, updating, and what to do when it does not show up:
 [Install and update](docs/guide/install.md).
 
 **Then, once per person:** `/daikenja:setup-user` -- a few questions, writes
-your settings. **Optional:** `/daikenja:tensei` -- changes how Claude answers
-in every session ([see the difference](docs/guide/tensei.md)). Next:
-[Try it in five minutes](#try-it-in-five-minutes).
+your settings. Next: [Try it in five minutes](#try-it-in-five-minutes). Tensei,
+the rules that change how Claude answers, is now its own plugin:
+[by-carlos/tensei](https://github.com/by-carlos/tensei).
 
 ## Try it in five minutes
 
@@ -123,7 +123,6 @@ can read the project's repository can read. Every file, and what leaves your mac
 | [Writing a reply](docs/guide/writing.md) | you have a message to answer, draft or check |
 | [The project ledger](docs/guide/ledger.md) | you want decisions kept, or need to know what was decided |
 | [Reviewing things](docs/guide/reviewing.md) | you have a transcript, a document or a thread to check |
-| [Tensei](docs/guide/tensei.md) | you want Claude to answer headline-first, say how sure it is, and rank its options -- see the side-by-side example |
 | [Your data](docs/guide/your-data.md) | you want to know what is stored, where, and what leaves your machine |
 | [The Slack bot](docs/guide/slack-bot.md) | you want summaries and checks inside Slack |
 | [FAQ](docs/guide/faq.md) | something did not behave the way you expected |

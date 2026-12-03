@@ -1,6 +1,6 @@
 # Your data
 
-[Home](../../README.md) · [Install](install.md) · [Commands](commands.md) · [Writing](writing.md) · [Ledger](ledger.md) · [Reviewing](reviewing.md) · [Tensei](tensei.md) · **Your data** · [Slack bot](slack-bot.md) · [FAQ](faq.md) · [Why](why.md)
+[Home](../../README.md) · [Install](install.md) · [Commands](commands.md) · [Writing](writing.md) · [Ledger](ledger.md) · [Reviewing](reviewing.md) · **Your data** · [Slack bot](slack-bot.md) · [FAQ](faq.md) · [Why](why.md)
 
 > **In short:** Daikenja has no server of its own. It keeps plain files: your
 > personal ones in your home folder (or your own Google Drive, if you opt in),
@@ -8,7 +8,7 @@
 > can read it. What a skill reads is processed by Claude, as in any Claude Code
 > session. It never sends a message or posts anything for you.
 
-[![Three places Daikenja keeps files. Your machine: settings, persona notes, writing style, glossary, Tensei and backups, private to you. Your Google Drive, only if you opt in: persona notes or writing style. The project's git repository: the ledger, DECISIONS.md at the root and .daikenja/open.md, plus the optional project card, shared with everyone who can read the repository, with git keeping the history. Anything a skill reads is also processed by Claude.](../diagrams/where-data-lives.svg)](../diagrams/where-data-lives.svg)
+[![Three places Daikenja keeps files. Your machine: settings, persona notes, writing style, glossary and backups, private to you. Your Google Drive, only if you opt in: persona notes or writing style. The project's git repository: the ledger, DECISIONS.md at the root and .daikenja/open.md, plus the optional project card, shared with everyone who can read the repository, with git keeping the history. Anything a skill reads is also processed by Claude.](../diagrams/where-data-lives.svg)](../diagrams/where-data-lives.svg)
 
 ## What leaves your machine
 
@@ -45,7 +45,7 @@ about colleagues as personal data.
 **Anything built from persona notes stays private too.** The persona file's
 first line is `<!-- daikenja:private -->`, and `remember-persona` puts it back
 if it goes missing. `preflight`'s reviewer findings, and anything
-[Tensei](tensei.md) has Claude write from your persona notes (a role-play
+[Tensei](https://github.com/by-carlos/tensei) has Claude write from your persona notes (a role-play
 review, a reply plan built around how someone will react, a digest quoting
 either), go only to the session's scratch folder with that same first line,
 never to your working folder or a repository. A git hook that refuses files
@@ -72,8 +72,6 @@ enters the history.
     1, made only alongside a note it is writing anyway, and reported.
   - `learn-voice` rewrites your writing style in one go, after saving a dated
     backup of the old one.
-- **`tensei`** asks once, "Adopt this way of working?", before writing its
-  file or changing your `CLAUDE.md`.
 
 ## Every file, and who writes it
 
@@ -88,8 +86,6 @@ open any of these files for you.
 | How you write | `~/.claude/daikenja/writing-style.md`, or `daikenja/writing-style.md` in your Google Drive | you, plus `learn-voice`; `setup-user` appends the stance-check lines, only on your yes |
 | Backups of your writing style, and what `learn-voice` noticed but kept out | `~/.claude/daikenja/writing-style.*.md`, dated | `learn-voice` |
 | Your domain glossary -- a reference you keep by hand; no skill reads or writes it | `~/.claude/daikenja/glossary.md` | you; `setup-user` creates the blank file |
-| Tensei, if you adopted it | `~/.claude/daikenja/tensei.md` and `.tensei-manifest.json`, plus one line in `~/.claude/CLAUDE.md` | `tensei` |
-| Tensei backups | `~/.claude/backups/tensei-<timestamp>/` | `tensei` |
 | A project's decisions in force | `DECISIONS.md` at the root of each of the project's repositories -- see note | `project-log` only; never committed for you |
 | A project's open items, context links and sources | `.daikenja/open.md` in the project's home repository | `project-log` only; never committed for you |
 | A project's card | `.daikenja/project.md` in the home repository | `setup-project`, when you accept it |

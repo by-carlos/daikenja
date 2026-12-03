@@ -59,8 +59,9 @@ Read these before the first output:
 ## The discipline is this skill's own
 
 A user may have installed a conversational register of their own -- labelled
-response parts, a brevity rule -- through `/daikenja:tensei` or by hand. It
-is per user, may be absent and may be edited, so nothing here depends on it.
+response parts, a brevity rule -- such as the separate Tensei plugin
+(https://github.com/by-carlos/tensei), or by hand. It is per user, may be
+absent and may be edited, so nothing here depends on it.
 The rules below are written into this skill so it behaves the same on every
 install:
 
@@ -398,7 +399,7 @@ long bullet keeps unfinished text on the same line or indents the wrap.
 
 **No conversational markers and no register labels**, whatever the user has
 installed. The markers above are this form's own structure and are fixed here;
-they are not `tensei`'s, and the two sets never mix. No emoji beyond them, no
+they are not that register's, and the two sets never mix. No emoji beyond them, no
 preamble, no closing offer, and never a question -- there is nobody to answer
 one.
 

@@ -405,22 +405,8 @@ ledger from a decision log, a wiki space or a Slack channel you already have.
 You will not need to run /daikenja:setup-user again.
 ```
 
-**Then, only if `~/.claude/daikenja/tensei.md` does not exist, offer
-`/daikenja:tensei`** in the same message. This is the one place Daikenja
-suggests it -- no other skill does -- so a new user hears about it once, at
-setup, and never again unprompted:
-
-```
-Optionally, run /daikenja:tensei to adopt the Daikenja way of working: how
-answers are shaped, when the agent pushes back, how it lays out options, and
-a few working rules. It shows what will change before asking.
-```
-
-If the file exists, say nothing about it: the user already decided, and
-updates reach them through Step 2's upgrade notes.
-
-Both are offers, not chained skills. This skill ends here whether or not the
-user takes them.
+That is an offer, not a chained skill. This skill ends here whether or not the
+user takes it.
 
 ## Re-running this skill
 

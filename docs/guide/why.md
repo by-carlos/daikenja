@@ -1,6 +1,6 @@
 # Why Daikenja
 
-[Home](../../README.md) · [Install](install.md) · [Commands](commands.md) · [Writing](writing.md) · [Ledger](ledger.md) · [Reviewing](reviewing.md) · [Tensei](tensei.md) · [Your data](your-data.md) · [Slack bot](slack-bot.md) · [FAQ](faq.md) · **Why**
+[Home](../../README.md) · [Install](install.md) · [Commands](commands.md) · [Writing](writing.md) · [Ledger](ledger.md) · [Reviewing](reviewing.md) · [Your data](your-data.md) · [Slack bot](slack-bot.md) · [FAQ](faq.md) · **Why**
 
 > **In short:** most of a working week is reading what others wrote, answering
 > it, and remembering what was settled. Daikenja helps with those three and

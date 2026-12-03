@@ -1,6 +1,6 @@
 # Writing a reply
 
-[Home](../../README.md) · [Install](install.md) · [Commands](commands.md) · **Writing** · [Ledger](ledger.md) · [Reviewing](reviewing.md) · [Tensei](tensei.md) · [Your data](your-data.md) · [Slack bot](slack-bot.md) · [FAQ](faq.md) · [Why](why.md)
+[Home](../../README.md) · [Install](install.md) · [Commands](commands.md) · **Writing** · [Ledger](ledger.md) · [Reviewing](reviewing.md) · [Your data](your-data.md) · [Slack bot](slack-bot.md) · [FAQ](faq.md) · [Why](why.md)
 
 > **In short:** `thread` works out what a thread is asking and what you need to
 > decide, `compose` writes the message, and `preflight` challenges a draft you
