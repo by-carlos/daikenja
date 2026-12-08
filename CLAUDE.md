@@ -82,6 +82,9 @@ Instructions for Claude Code and other agents working in this repo.
   minor.
 - **Tag per released version** (not per commit, not major-only) -- the
   `CHANGELOG.md` release links assume a tag exists for each version.
+- **Only one release PR is open at a time.** Running `release-prepare.yml` again
+  opens a fresh one from current `main`, then closes the older one and deletes
+  its branch, so a hand-added codename has to be added again.
 - **The five steps above can run as two GitHub Actions workflows** instead of
   by hand: `.github/workflows/release-prepare.yml` (`workflow_dispatch`, an
   optional `bump` input) does steps 1-3 and opens a PR against `main`;
