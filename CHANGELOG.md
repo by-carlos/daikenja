@@ -21,6 +21,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- **`judgement` now starts only when you type `/daikenja:judgement`.** Nothing
+  starts it on its own, and being startable by plain words kept its description
+  in every session's skill listing. Its behaviour is unchanged, its description
+  now says it runs only when typed, and the Slack bot's `@daikenja judgement`
+  still works, because the bot already types the command. The Commands,
+  Reviewing, Install and FAQ guide pages now say five skills start from plain
+  words, not six.
+
 - **`meeting-review` now starts only when you type `/daikenja:meeting-review`.**
   It ran once across two machines, and being startable by plain words kept its
   description in every session's skill listing, about 70 tokens a turn. A

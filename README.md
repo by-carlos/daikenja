@@ -54,7 +54,7 @@ pushed. Coming from an earlier version? See
 | Keep a record of what a project decided | `project-log` | [Ledger](docs/guide/ledger.md) |
 | Catch up on a project after time away | `project-catchup` | [Ledger](docs/guide/ledger.md) |
 | Turn a meeting transcript into decisions and action items | `meeting-review` (typed only) | [Reviewing](docs/guide/reviewing.md) |
-| Check a document or thread against what was already decided | `judgement` | [Reviewing](docs/guide/reviewing.md) |
+| Check a document or thread against what was already decided | `judgement` (typed only) | [Reviewing](docs/guide/reviewing.md) |
 | Get straighter answers from Claude in every session -- the finding first, how sure it is, risks up front, options ranked | the separate Tensei plugin | [by-carlos/tensei](https://github.com/by-carlos/tensei) |
 | Get a thread summarised or checked without leaving Slack | the optional Slack bot | [Slack bot](docs/guide/slack-bot.md) |
 | Have something send, post or schedule on your behalf | **Not this.** It drafts and records; you send. | [Why](docs/guide/why.md) |
