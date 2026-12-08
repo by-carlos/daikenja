@@ -49,7 +49,7 @@ padded one.
 
 ## Claims against the ledger: `judgement`
 
-`/daikenja:judgement`, or "is this right?", takes a thread or a document and
+`/daikenja:judgement` takes a thread or a document and
 tells you three things: which parts a recorded decision already settles, which
 are plain fact, and which are presented as settled but not established. It
 reads every `DECISIONS.md` of the project, across all its repositories, and

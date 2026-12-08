@@ -103,7 +103,7 @@ Paths: `templates/personas.md`, `skills/remember-persona/`, `docs/reviewer-perso
 
 ## Skill invocation
 
-Paths: `skills/compose/`, `skills/meeting-review/`, `docs/guide/commands.md`
+Paths: `skills/compose/`, `skills/meeting-review/`, `skills/judgement/`, `docs/guide/commands.md`
 
 - **`compose` is model-invocable on a narrow trigger: the words "compose",
   "run compose on" or "polish this message", or a message Claude will post or
@@ -122,6 +122,11 @@ Paths: `skills/compose/`, `skills/meeting-review/`, `docs/guide/commands.md`
   and the Tensei plugin's logging offer starts it, and the hand-off from
   `meeting-review` to `project-log` is unchanged. Revisit: if having to type the command turns
   out to block real use. Source: #344
+- **`judgement` is typed-only (`disable-model-invocation: true`).** — no skill
+  or reflex starts it, and listing it every session costs tokens for a skill
+  used on request; the Slack bot is unaffected because it types
+  `/daikenja:judgement` itself. Revisit: if having to type the command turns
+  out to block real use. Source: the pull request that made this change
 
 ## Tensei
 
