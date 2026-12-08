@@ -126,7 +126,7 @@ Paths: `skills/compose/`, `skills/meeting-review/`, `skills/judgement/`, `docs/g
   or reflex starts it, and listing it every session costs tokens for a skill
   used on request; the Slack bot is unaffected because it types
   `/daikenja:judgement` itself. Revisit: if having to type the command turns
-  out to block real use. Source: the pull request that made this change
+  out to block real use. Source: #350
 
 ## Tensei
 
