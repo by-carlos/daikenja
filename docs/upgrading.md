@@ -43,6 +43,37 @@ Everything here is written to be done by hand if you would rather.
 
 ## [Unreleased]
 
+### `review` and `summary` use your glossary
+
+Only affects you if you have `~/.claude/daikenja/glossary.md`.
+
+- **What changed on disk:** nothing yet. The new `review` and `summary` skills
+  search that file, and `review` adds the terms you define when it asks.
+- **If you do nothing:** the skills use the file as it is. Its introduction
+  still says no skill reads or writes it, which is no longer true.
+- **The edit:** remove that statement.
+
+  Before:
+
+  ```
+  plugin, and no skill copies it anywhere. **No skill reads or writes it:**
+  `setup-user` creates the blank file and nothing touches it afterwards, so you
+  keep it by hand. If you want Claude to use it in a session, point at it
+  ("check my glossary at `~/.claude/daikenja/glossary.md`").
+  ```
+
+  After:
+
+  ```
+  plugin, and no skill copies the file anywhere. The `review` and `summary`
+  skills search it, and `review` adds the terms you define.
+  ```
+
+  A copy older than that statement already says skills search it: leave it.
+
+- **Can `setup-user` make it:** no, it never edits your glossary. Do it by hand.
+- **Reversible:** yes, it is your own text.
+
 ### Tensei moved to its own plugin
 
 Only affects you if you installed Tensei with `/daikenja:tensei`.

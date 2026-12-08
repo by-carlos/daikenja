@@ -103,7 +103,7 @@ Paths: `templates/personas.md`, `skills/remember-persona/`, `docs/reviewer-perso
 
 ## Skill invocation
 
-Paths: `skills/compose/`, `skills/meeting-review/`, `skills/judgement/`, `docs/guide/commands.md`
+Paths: `skills/compose/`, `skills/meeting-review/`, `skills/judgement/`, `skills/review/`, `skills/doc-review/`, `skills/summary/`, `docs/guide/commands.md`
 
 - **`compose` is model-invocable on a narrow trigger: the words "compose",
   "run compose on" or "polish this message", or a message Claude will post or
@@ -127,6 +127,20 @@ Paths: `skills/compose/`, `skills/meeting-review/`, `skills/judgement/`, `docs/g
   used on request; the Slack bot is unaffected because it types
   `/daikenja:judgement` itself. Revisit: if having to type the command turns
   out to block real use. Source: #350
+- **`doc-review` keeps "review this doc" and "review this page"; `review`
+  claims only outside material: dumps, exported wikis, standards sets, pull
+  requests, repositories and ingestion.** — two skills answering the same
+  request makes the pick unpredictable, and they run different checks.
+  Revisit: if either one fires on the other's asks. Source: #351
+
+## Glossary
+
+Paths: `templates/glossary.md`, `skills/review/`, `skills/summary/`, `docs/config-writers.md`
+
+- **`review` is the only skill that writes `glossary.md`, and only terms the
+  user defined; `summary` searches it and never writes.** — a wrong gloss gets
+  pasted to other people, so nothing inferred is saved. Revisit: if another
+  skill needs to add terms. Source: #351
 
 ## Tensei
 

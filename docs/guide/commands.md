@@ -6,7 +6,7 @@
 > ask for it in plain words. Typing the command always works: type `/` in the
 > message box and pick from the list.
 
-Five skills also start when you describe what you want; the rest run only when
+Six skills also start when you describe what you want; the rest run only when
 you type them. "Plain words" below shows a phrase that works; a dash means
 type the command. When plain words stop working, see
 [Install § When plain words do not start a skill](install.md#when-plain-words-do-not-start-a-skill).
@@ -43,10 +43,13 @@ More: [The project ledger](ledger.md).
 |---|---|---|
 | Turn a transcript into ledger entries | `/daikenja:meeting-review` | -- |
 | Review a document before sharing | `/daikenja:doc-review` | "review this doc" |
+| Check outside material before trusting or importing it | `/daikenja:review` | "review this dump", "review this PR" |
 | Check claims against the ledger | `/daikenja:judgement` | -- |
 | Get coaching on how you handled a thread | `/daikenja:self-review` | -- |
+| Write something up in a fixed summary format | `/daikenja:summary` | -- |
 
-More: [Reviewing things](reviewing.md).
+More: [Reviewing things](reviewing.md). `review` and `summary` also need the
+[Tensei plugin](https://github.com/by-carlos/tensei).
 
 ## Setup
 

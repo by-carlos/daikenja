@@ -31,7 +31,8 @@ faster:
   keeps the history. No database, no service, no account -- anyone can read it
   without Daikenja.
 - **You stay the author.** It drafts; you send. Shared files change only on
-  your yes. ([The details](your-data.md#when-it-asks-first))
+  your yes; the exception is `review`, which writes its own report files into
+  the project. ([The details](your-data.md#when-it-asks-first))
 
 ## When not to use it
 

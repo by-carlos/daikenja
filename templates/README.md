@@ -27,7 +27,7 @@ live files; these are only the starting points.
 - [`glossary.md`](glossary.md) -- the empty domain glossary `setup-user` copies
   to `~/.claude/daikenja/glossary.md` if absent: one line per term, ten words
   of gloss at most, with project, date and source. Always local, never a
-  pointer or a Drive file. Manual-only: no skill reads or writes it after
-  `setup-user` creates it, so the user keeps it by hand.
+  pointer or a Drive file. `review` and `summary` search it, and only `review`
+  adds to it, with terms the user defined.
 
 Nothing in this directory may contain personal or organization data.

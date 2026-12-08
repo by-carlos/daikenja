@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- **Two new skills, `review` and `summary`.** `/daikenja:review` checks outside
+  material (document dumps, exported wikis, standards sets, pull requests,
+  repositories) before you trust or import it, and saves ranked findings under
+  `docs/reviews/`; it also starts from plain words, so six skills now do.
+  `/daikenja:summary` writes a subject up in a fixed, skimmable format and runs
+  only when typed. Both need the Tensei plugin and use your glossary, which
+  until now no skill read or wrote.
+
 ### Removed
 
 - **Tensei, the way of working, has moved to its own plugin.** The `tensei`
