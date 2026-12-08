@@ -237,9 +237,9 @@ For each of `personas.md`, `writing-style.md` and `glossary.md`:
 
 `glossary.md` differs from the other two in one way: it is not a pointer in
 `daikenja.yaml` and has no Google Drive form. It always lives at
-`~/.claude/daikenja/glossary.md`. It is manual-only: no skill reads or writes
-it after this step, so the user keeps it by hand. The Drive offer below is for
-the two pointer files only.
+`~/.claude/daikenja/glossary.md`. After this step `review` and `summary` search
+it and `review` adds terms the user defined; this skill never touches it again.
+The Drive offer below is for the two pointer files only.
 
 ### The stance check, opt-in
 

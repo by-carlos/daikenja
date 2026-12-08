@@ -2,18 +2,21 @@
 
 [Home](../../README.md) · [Install](install.md) · [Commands](commands.md) · [Writing](writing.md) · [Ledger](ledger.md) · **Reviewing** · [Your data](your-data.md) · [Slack bot](slack-bot.md) · [FAQ](faq.md) · [Why](why.md)
 
-> **In short:** four skills that read something and report on it, without
+> **In short:** six skills that read something and report on it, without
 > rewriting it. A meeting transcript becomes proposed ledger entries; a
-> document gets a checklist review; a thread or page is checked against what
-> the project already decided; and a thread you took part in gets private
-> coaching on your own moves.
+> document gets a checklist review; outside material is checked before you
+> trust it; a thread or page is checked against what the project already
+> decided; a thread you took part in gets private coaching on your own moves;
+> and a subject gets written up in a fixed summary format.
 
 | You have... | Run | You get back |
 |---|---|---|
 | A meeting transcript | `/daikenja:meeting-review` | Decisions, action items and open questions, proposed for the ledger |
 | A document you are about to share | `/daikenja:doc-review` | A list of findings against a fixed checklist |
+| Outside material you are about to trust or import | `/daikenja:review` | Ranked findings, saved in `docs/reviews/` |
 | A thread or page making claims | `/daikenja:judgement` | Which claims the ledger settles, which are plain fact, which are presented as settled but not established |
 | A thread you were part of | `/daikenja:self-review` | Private coaching on how you handled it |
+| Something to write up for a reader who was not there | `/daikenja:summary` | A short answer, a numbered list, and a recommendation if there is one |
 
 ## Meeting transcripts: `meeting-review`
 
@@ -47,6 +50,30 @@ contradictions, and content that is stale on its face.
 **It reports and never rewrites.** A clean document gets a short report, not a
 padded one.
 
+## Outside material: `review`
+
+`/daikenja:review`, or "review this dump", "review this PR" or "ingest these
+standards", checks material that came from somewhere else before you trust it,
+import it or build on it: a document dump, an exported wiki, a standards set, a
+pull request, a repository. It looks for what is missing, contradicts itself,
+cannot be done, has no owner or date, or is wrong on the merits. For a document
+you are about to share yourself, use `doc-review`.
+
+- **It needs the [Tensei plugin](https://github.com/by-carlos/tensei)**, and
+  stops with the install lines without it.
+- **It asks you to run it on Opus or stronger**, and reads the material through
+  Sonnet subagents. A large source costs accordingly.
+- **It asks questions** before reading, and again afterwards if something is
+  still open. Each one has a default.
+- **It writes files without asking:** the findings go to
+  `docs/reviews/<date>-<name>.md` in the project you run it from, plus a
+  `DIGEST.md` copy at the root of a reviewed repository it can write to.
+- **Findings are ranked** Blocker, Major or Minor, each with a location and a
+  quote, and the report says what was not checked. There is no pass or fail.
+- **It uses your glossary** (`~/.claude/daikenja/glossary.md`), if you have
+  one, and adds the terms you define when it asks.
+- It can draft a comment for the source. It never posts it.
+
 ## Claims against the ledger: `judgement`
 
 `/daikenja:judgement` takes a thread or a document and
@@ -74,3 +101,17 @@ your own moves, with evidence from the thread.
 - **It writes nothing** and produces nothing you could paste anywhere.
 
 It runs only when you type it.
+
+## A fixed summary format: `summary`
+
+`/daikenja:summary`, optionally followed by a subject, writes up the subject, or
+the conversation so far, in one skimmable shape: a short context that already
+holds the answer, a numbered list, then a recommendation and notes only when
+there is something to say. It is written for a reader who was not there, so you
+can paste it elsewhere.
+
+It runs only when you type it: asking Claude to "summarize this" gets an
+ordinary answer. It needs the
+[Tensei plugin](https://github.com/by-carlos/tensei), looks terms up in your
+glossary and writes nothing. For an overview of a project's ledger, use
+[`project-summary`](ledger.md) instead.

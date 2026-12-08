@@ -5,10 +5,11 @@ terms of art -- each glossed once, so you have one place to look a term up
 instead of asking twice what it means.
 
 This file is yours and it stays on your machine. Nothing here ships with the
-plugin, and no skill copies it anywhere. **No skill reads or writes it:**
-`setup-user` creates the blank file and nothing touches it afterwards, so you
-keep it by hand. If you want Claude to use it in a session, point at it
-("check my glossary at `~/.claude/daikenja/glossary.md`").
+plugin, and no skill copies the file anywhere. `setup-user` creates it blank.
+After that the `review` and `summary` skills search it for the terms they meet,
+and a term they use appears glossed in what they write. Only `review` writes to
+it, adding the terms you define when it asks. You can edit it by hand at any
+time.
 
 **One line per term.** Bold term, an em dash, a gloss of ten words or fewer,
 then a bracket with the project the term belongs to, the date, and where the

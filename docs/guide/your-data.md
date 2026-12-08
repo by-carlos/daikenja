@@ -72,6 +72,9 @@ enters the history.
     1, made only alongside a note it is writing anyway, and reported.
   - `learn-voice` rewrites your writing style in one go, after saving a dated
     backup of the old one.
+- **`review` writes its own report files without asking**, in `docs/reviews/`
+  and as `DIGEST.md` in a repository you gave it to review. In your glossary it
+  only adds, or confirms, terms you defined when it asked.
 
 ## Every file, and who writes it
 
@@ -85,7 +88,8 @@ open any of these files for you.
 | Your notes on the people you write to | `~/.claude/daikenja/personas.md`, or `daikenja/personas.md` in your Google Drive | you, plus `remember-persona` |
 | How you write | `~/.claude/daikenja/writing-style.md`, or `daikenja/writing-style.md` in your Google Drive | you, plus `learn-voice`; `setup-user` appends the stance-check lines, only on your yes |
 | Backups of your writing style, and what `learn-voice` noticed but kept out | `~/.claude/daikenja/writing-style.*.md`, dated | `learn-voice` |
-| Your domain glossary -- a reference you keep by hand; no skill reads or writes it | `~/.claude/daikenja/glossary.md` | you; `setup-user` creates the blank file |
+| Your domain glossary -- terms `review` and `summary` look up | `~/.claude/daikenja/glossary.md` | you, plus `review` for terms you define; `setup-user` creates the blank file |
+| Review findings | `docs/reviews/` in the project you run `review` from, plus `DIGEST.md` in a reviewed repository | `review` |
 | A project's decisions in force | `DECISIONS.md` at the root of each of the project's repositories -- see note | `project-log` only; never committed for you |
 | A project's open items, context links and sources | `.daikenja/open.md` in the project's home repository | `project-log` only; never committed for you |
 | A project's card | `.daikenja/project.md` in the home repository | `setup-project`, when you accept it |
