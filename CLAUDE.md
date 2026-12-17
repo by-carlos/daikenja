@@ -4,14 +4,6 @@ Instructions for Claude Code and other agents working in this repo.
 
 ## Git and merge conventions
 
-- **Merge strategy:** default to **squash merge** for pull requests, unless a
-  skill or workflow in this repo specifies otherwise, or the maintainer asks for
-  a different one.
-- **Branch cleanup:** delete a branch after it is merged, unless the workflow
-  says to keep it.
-- **Never push directly to `main`.** Work on a branch off `main` and open a PR.
-- **Merging is never unilateral.** Propose the merge and wait for the
-  maintainer's explicit OK.
 - **A branch that sat while other PRs landed is rebuilt, not merged.** Before
   resolving any conflict, `git fetch origin` and read what actually landed on
   `main` -- the diffs, not just the file names. Changes land here in batches, so
@@ -102,10 +94,6 @@ Instructions for Claude Code and other agents working in this repo.
 
 ## Distribution and branch protection
 
-- **`main` is the working branch, `release` is what users get.** The
-  marketplace entry in `by-carlos/claude-plugins` points its plugin source at
-  Daikenja's `release` branch, which only ever advances by the fast-forward
-  push in step 4 above. A merge to `main` never reaches installers on its own.
 - **Both branches are protected on GitHub**, not just documented here:
   `main` requires a pull request, the maintainer's Code Owner approval, and
   passing `gitleaks` and `validate` checks. Repository admins can bypass its
