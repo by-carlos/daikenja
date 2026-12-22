@@ -1,6 +1,6 @@
 name: Bug report
 description: Daikenja isn't working as expected.
-labels: ["bug"]
+type: Bug
 body:
   - type: markdown
     attributes:
