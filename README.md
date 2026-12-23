@@ -151,3 +151,7 @@ Free for any use, including at work, except building a competing commercial
 product. Each release becomes Apache-2.0 two years after it is made available.
 Formally [FSL-1.1-ALv2](LICENSE); versions before 0.6.0 were released under
 MIT.
+
+© 2026 [Carlos Eng](https://github.com/by-carlos). For a commercial licence or consulting,
+contact me on [GitHub](https://github.com/by-carlos) or
+[LinkedIn](https://www.linkedin.com/in/carlos-eng/).
