@@ -58,6 +58,23 @@ jobs:
           print('transport imports clean')
           "
 
+  # One check name for the rule on `main` to require. `bot` runs once per Python
+  # version, so its own check names change with the matrix. `always()` makes this
+  # run after a failure too: a skipped check would count as passed.
+  tests:
+    if: always()
+    needs: [bot]
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions: {}
+    steps:
+      - name: every bot run passed
+        env:
+          RESULT: ${{ needs.bot.result }}
+        run: |
+          echo "bot: $RESULT"
+          [ "$RESULT" = success ]
+
   validate:
     runs-on: ubuntu-latest
     permissions:
