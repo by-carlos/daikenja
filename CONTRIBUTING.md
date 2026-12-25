@@ -102,7 +102,7 @@ maintainer's Code Owner approval.
 
 ## Validation
 
-`.github/workflows/ci.yml` runs on every push and pull request:
+`.github/workflows/ci.yml` runs on every pull request and on pushes to `main`:
 
 - **gitleaks** scans the full history for secrets, with historical findings
   baselined in `.gitleaks-baseline.json`.

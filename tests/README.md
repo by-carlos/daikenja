@@ -21,8 +21,8 @@ stage's acceptance checks can be re-run later against the same inputs.
   ...):` block names a real heading in the doc itself, paired with real
   `skills/*/SKILL.md` sections that cite it. Requires
   `pyyaml` (`pip install pyyaml`) and the `claude` CLI on `PATH`. Run it with
-  `python tests/check-invariants.py`; CI runs it on every push and pull
-  request via `.github/workflows/ci.yml`. A new fixture must carry a
+  `python tests/check-invariants.py`; CI runs it on every pull request
+  and on pushes to `main` via `.github/workflows/ci.yml`. A new fixture must carry a
   `Depends on:` line in its prose header naming the contract sections it
   exercises, e.g. `Depends on: open-format.md "Section: Open items",
   project-log "Say when a handle is new"` -- bare doc/skill names, section titles quoted
