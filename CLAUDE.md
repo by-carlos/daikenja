@@ -82,7 +82,9 @@ Instructions for Claude Code and other agents working in this repo.
   optional `bump` input) does steps 1-3 and opens a PR against `main`;
   `.github/workflows/release-publish.yml` (on a push to `main` that changes
   `.claude-plugin/plugin.json`, gated on the plugin version having changed) does steps 4-5 once that PR merges. Both need
-  a `RELEASE_TOKEN` repository secret -- the default `GITHUB_TOKEN` cannot
+  the `RELEASE_TOKEN` secret of the `publishing` environment, which only a run
+  on `main` started by `by-carlos` can read; never store it as a repository
+  secret, where a workflow on any branch could. The default `GITHUB_TOKEN` cannot
   update `release` under the `release updates` ruleset, and a pull request it
   opens can never trigger `ci.yml`'s required checks, since bot-raised events
   don't trigger further workflow runs. `RELEASE_TOKEN` needs `contents: write`
